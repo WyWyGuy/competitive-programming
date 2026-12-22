@@ -1,0 +1,1 @@
+print("hiss" if "ss" in str(input()) else "no hiss")
